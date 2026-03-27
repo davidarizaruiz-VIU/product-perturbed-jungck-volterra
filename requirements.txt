@@ -1,0 +1,4 @@
+numpy>=1.22
+matplotlib>=3.5
+pandas>=1.4
+scikit-learn>=1.0  # Required for Experiment 6 (AI initializer: Table 2, Figures 8-11)
